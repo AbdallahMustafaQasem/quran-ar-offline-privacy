@@ -18,29 +18,32 @@
 </head>
 <body>
 <h1>Al-Quran Al-Kareem Privacy Policy</h1>
-<p class="meta">Effective date: 2 December 2026 · App: القرآن الكريم (package <code>com.syntaxrerror.quranar.offline</code>) · Developer: Abdallah Qasem</p>
+<p class="meta">Effective date: 4 December 2026 · App: القرآن الكريم (package <code>com.syntaxrerror.quranar.offline</code>) · Developer: Abdallah Qasem</p>
 
-<p>Al-Quran Al-Kareem lets you read the Holy Quran, listen to and download recitations by many reciters, read morning and evening adhkar, and use an electronic tasbeeh counter. This policy explains what information the app uses, what stays on your device, and what is shared with third parties such as Google (advertising, anonymous statistics and notifications).</p>
+<p>Al-Quran Al-Kareem lets you read the Holy Quran, listen to and download recitations by many reciters (also in the background), read morning and evening adhkar, use an electronic tasbeeh counter, set reading reminders, and see prayer times with optional prayer-time notifications. This policy explains what information the app uses, what stays on your device, and what is shared with third parties such as Google (advertising, anonymous statistics and notifications).</p>
 
 <h2>1. Summary</h2>
 <ul>
   <li>No account and no sign-up.</li>
   <li>Downloaded recitations, your tasbeeh counts and text, and your settings stay on your device. We do not receive them.</li>
-  <li>Recitations you play or download are fetched from the public mp3quran.net servers (see section 4).</li>
+  <li>Recitations you play or download, the reciter list and ayah timings are fetched from the public mp3quran.net servers (see section 4).</li>
+  <li>Prayer times: if you allow it, the app uses your <strong>approximate</strong> location (rounded to about 1 km) to download a year of prayer times from the free Aladhan service (api.aladhan.com). You can type a city instead. We do not receive or store your location on any server of ours.</li>
   <li>The app shows ads provided by Google AdMob, which may collect device identifiers (such as the advertising ID) and usage data to serve and measure ads.</li>
   <li>The app uses Google Firebase Analytics for anonymous usage statistics and Firebase Cloud Messaging to receive occasional notifications.</li>
 </ul>
 
 <h2>2. Information we do not collect</h2>
-<p>We do not ask for your name, email address, phone number, location, or payment details. We do not run our own servers that store your data, and we do not sell personal information.</p>
+<p>We do not ask for your name, email address, phone number, or payment details. Location is used only for prayer times, only if you allow it, and only as described in section 4. We do not run our own servers that store your data, and we do not sell personal information.</p>
 
 <h2>3. Data stored on your device</h2>
-<p>The following is stored locally in the app's private storage and is never uploaded by us: recitation audio files you download, your tasbeeh counts and custom tasbeeh text, and simple app settings (such as how many times a tip has been shown). Uninstalling the app removes this data.</p>
+<p>The following is stored locally in the app's private storage and is never uploaded by us: recitation audio files you download, your tasbeeh counts and custom tasbeeh text, your reading-reminder times, your prayer-times settings (the rounded coordinates or city you chose, the calculation method, and which prayers notify you), the downloaded yearly prayer times, the last surah you read or listened to and its position, and simple app settings (such as how many times a tip has been shown). Uninstalling the app removes this data.</p>
 
 <h2>4. Network access</h2>
 <table>
 <tr><th>Feature</th><th>What happens</th></tr>
 <tr><td>Listening and downloading recitations</td><td>Audio is streamed or downloaded from the public servers of mp3quran.net. Your IP address is visible to that service, as with any web request. Downloaded files are saved only inside the app's own storage.</td></tr>
+<tr><td>Reciter list and ayah timings</td><td>The list of reciters and recitations, and the timing data used to highlight the ayah being recited, are downloaded from the public API of mp3quran.net and saved on your device. Nothing about you is sent.</td></tr>
+<tr><td>Prayer times</td><td>When you use "Locate me", your approximate position is rounded to about 1 km and sent to the free Aladhan API (<code>api.aladhan.com</code>) together with the calculation method, to download the prayer times for the year. If you type a city instead, the city and country names are sent. The app checks your approximate location again when it opens, and downloads new times only when you have moved more than about 15 km. The times are stored on your device and work offline. Aladhan's handling of requests is governed by its own terms (<a href="https://aladhan.com">aladhan.com</a>). The city name shown in the app is looked up with Android's built-in geocoder.</td></tr>
 <tr><td>Our other apps</td><td>The "Our other apps" screen downloads a public list of the developer's apps and their icons from <code>syntaxerror-apps.web.app</code>. Nothing about you is sent. Tapping an app opens Google Play.</td></tr>
 <tr><td>Share and rate the app</td><td>Opens your chosen sharing app or Google Play. The app does not receive what you share or your rating.</td></tr>
 <tr><td>Reading the Quran and adhkar</td><td>The text is built into the app and works without internet.</td></tr>
@@ -49,12 +52,15 @@
 <h2>5. Permissions and why they are used</h2>
 <table>
 <tr><th>Permission</th><th>Used for</th></tr>
-<tr><td>Internet, network state</td><td>Streaming and downloading recitations, the "Our other apps" list, ads, statistics, and notifications.</td></tr>
+<tr><td>Internet, network state</td><td>Streaming and downloading recitations, the reciter list, prayer times, the "Our other apps" list, ads, statistics, and notifications.</td></tr>
+<tr><td>Approximate location (optional)</td><td>Only for prayer times, only after you allow it, and only while you use the app. Precise location is never requested. You can deny it and type a city instead.</td></tr>
+<tr><td>Foreground service (media playback)</td><td>Keeping a recitation playing, with playback controls in a notification, when the app is in the background or the screen is off.</td></tr>
+<tr><td>Alarms and reminders, run at startup</td><td>Showing your reading reminders and prayer-time notifications at the times you chose, and setting them again after the phone restarts or the time zone changes.</td></tr>
 <tr><td>Keep device awake (wake lock)</td><td>Keeping recitation playback and downloads running.</td></tr>
-<tr><td>Notifications</td><td>Showing occasional notifications sent through Firebase Cloud Messaging. On Android 13 and later you can allow or deny this.</td></tr>
+<tr><td>Notifications</td><td>Showing reading reminders, prayer-time notifications, recitation playback controls and download progress, and occasional notifications sent through Firebase Cloud Messaging. On Android 13 and later you can allow or deny this.</td></tr>
 <tr><td>Advertising ID and ad services</td><td>Added by Google AdMob and Firebase to serve and measure ads and to count app installs.</td></tr>
 </table>
-<p>The app does not request access to your camera, microphone, contacts, location, or files outside its own storage.</p>
+<p>The app does not request access to your camera, microphone, contacts, precise location, background location, or files outside its own storage.</p>
 
 <h2>6. Advertising</h2>
 <p>The app uses Google AdMob to display banner and interstitial ads. AdMob may collect and use information such as your device's advertising ID, IP address, device and app information, and ad interaction data to show ads and measure their performance. You can reset or opt out of the advertising ID in your Android settings (Settings, Google, Ads, or Settings, Privacy, Ads). See <a href="https://policies.google.com/technologies/ads">how Google uses data from ads</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -70,7 +76,8 @@
 
 <h2>10. Your choices</h2>
 <ul>
-  <li>Turn notifications off at any time in Android settings.</li>
+  <li>Turn notifications off at any time in Android settings, or turn off individual reminders and prayer notifications inside the app.</li>
+  <li>Revoke location access in Android settings at any time and type a city instead.</li>
   <li>Reset or opt out of the advertising ID in your Android settings.</li>
   <li>Clear local data from Android Settings, Apps, the app, Storage, or by uninstalling.</li>
 </ul>
@@ -83,6 +90,6 @@
 
 <hr>
 <h2 dir="rtl" lang="ar">ملخص بالعربية</h2>
-<p dir="rtl" lang="ar">تطبيق القرآن الكريم يتيح قراءة القرآن والاستماع إلى التلاوات وتنزيلها، وقراءة أذكار الصباح والمساء، والمسبحة الإلكترونية. لا نطلب حسابًا ولا نجمع بياناتك الشخصية، وتبقى التلاوات التي تنزّلها وعدّاد المسبحة وإعداداتك على جهازك. تُجلب التلاوات من خوادم mp3quran.net العامة، وتُجلب قائمة "تطبيقاتنا الأخرى" من syntaxerror-apps.web.app دون إرسال أي معلومات عنك. يعرض التطبيق إعلانات من Google AdMob، وقد تجمع Google معرّف الإعلانات وبيانات الاستخدام لعرض الإعلانات، ويمكنك إعادة تعيين معرّف الإعلانات من إعدادات أندرويد. يستخدم التطبيق Google Firebase لإحصاءات استخدام مجهولة ولإرسال إشعارات من حين لآخر، ويمكنك إيقاف الإشعارات من إعدادات أندرويد. لا يطلب التطبيق الوصول إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع.</p>
+<p dir="rtl" lang="ar">تطبيق القرآن الكريم يتيح قراءة القرآن والاستماع إلى التلاوات وتنزيلها (حتى في الخلفية)، وقراءة أذكار الصباح والمساء، والمسبحة الإلكترونية، وتذكير القراءة، ومواقيت الصلاة مع تنبيه اختياري عند دخول وقت كل صلاة. لا نطلب حسابًا ولا نجمع بياناتك الشخصية، وتبقى التلاوات التي تنزّلها وعدّاد المسبحة وإعداداتك على جهازك. تُجلب التلاوات من خوادم mp3quran.net العامة، وتُجلب قائمة "تطبيقاتنا الأخرى" من syntaxerror-apps.web.app دون إرسال أي معلومات عنك. يعرض التطبيق إعلانات من Google AdMob، وقد تجمع Google معرّف الإعلانات وبيانات الاستخدام لعرض الإعلانات، ويمكنك إعادة تعيين معرّف الإعلانات من إعدادات أندرويد. يستخدم التطبيق Google Firebase لإحصاءات استخدام مجهولة ولإرسال إشعارات من حين لآخر، ويمكنك إيقاف الإشعارات من إعدادات أندرويد. لمواقيت الصلاة فقط، وبعد موافقتك، يستخدم التطبيق موقعك التقريبي (مقرّبًا إلى نحو كيلومتر) لتنزيل مواقيت السنة من خدمة Aladhan المجانية (api.aladhan.com)، ويمكنك إدخال المدينة بدلًا من ذلك. تُحفظ المواقيت على جهازك ولا نخزّن موقعك على أي خادم لنا. لا يطلب التطبيق الوصول إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع الدقيق أو الموقع في الخلفية.</p>
 </body>
 </html>
